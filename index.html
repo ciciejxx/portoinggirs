@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Siti Asiah</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Main Content (Home, About, Skills, Portfolio) -->
+    <div id="main-content">
+        <header>
+            <nav class="navbar">
+                <div class="logo">Asiah</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#certificates">Certificates</a></li>
+                </ul>
+                <div class="nav-extra">
+                    <div class="theme-toggle" id="theme-toggle-btn">
+                        <i class="fas fa-moon" id="theme-icon"></i>
+                    </div>
+                    <div class="hamburger" id="hamburger">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <section id="home" class="hero-section">
+            <div class="hero-text">
+                <p class="greeting"><i class="fab fa-linkedin" style="color: var(--text-muted); font-size: 1.2rem;"></i> Hi, I'm <span class="highlight">Siti Asiah</span></p>
+                <h2 class="subtext" style="display: flex; align-items: center; gap: 1rem;"><i class="far fa-check-circle" style="font-size: 4rem;"></i> Web Developer</h2>
+                <p style="margin-bottom: 2rem; color: var(--text-muted); font-size: 1.1rem;">A passionate web developer and student at SMKN 1 Ciomas, focused on building modern, interactive, and user-friendly web applications.</p>
+                <a href="cv.jpg" download class="btn primary-btn"><i class="fas fa-download"></i> Download CV</a>
+            </div>
+            <div class="hero-image">
+                <div class="blob-bg"></div>
+                <img src="Siti Asiah.png" alt="Siti Asiah" id="hero-img-element">
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="about-image">
+                <div class="blob-bg-2"></div>
+                <img src="Siti Asiah.png" alt="About Me" id="about-img-element">
+            </div>
+            <div class="about-text">
+                <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                <p>Hello, I am Siti Asiah, a Bachelor of Computer Science graduate who has a high interest and enthusiasm in the field of Web Development and Software Engineering, experienced in developing various web-based applications such as Student Attendance Applications, Notes App, and School Information Systems using HTML, CSS, JavaScript, PHP, MySQL, as well as basic Laravel, REST API, and UI/UX Design, accustomed to building CRUD features, user authentication, and responsive displays, and is an adaptive person, able to work independently or in a team, has good problem-solving skills, and a high enthusiasm to continue developing and creating effective and useful digital solutions.</p>
+            </div>
+        </section> 
+
+        <section id="skills" class="skills-section">
+            <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5 skill-icon html-icon"></i>
+                    <p>HTML & CSS</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js skill-icon js-icon"></i>
+                    <p>JavaScript</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database skill-icon" style="color: #4479A1;"></i>
+                    <p>PHP & MySQL</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-laravel skill-icon" style="color: #F05340;"></i>
+                    <p>Laravel</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-pen-nib skill-icon" style="color: #ae81ff;"></i>
+                    <p>UI/UX</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio-section">
+            <h2 class="section-title">Portfolio</h2>
+            <div class="portfolio-grid" id="portfolio-grid">
+                <!-- Projects will be rendered here by JS -->
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="certificates-section">
+            <h2 class="section-title">My <span class="highlight">Certificates</span></h2>
+            
+            <div class="cert-slider-container">
+                <div class="cert-track" id="cert-track">
+                    <!-- Cards will be rendered by JS -->
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 2rem;">
+                <button class="btn secondary-btn" id="view-all-certs-btn">Lihat Semua Sertifikat</button>
+            </div>
+        </section>
+
+        <!-- PDF Preview Modal -->
+        <div id="pdf-modal" class="cert-modal hidden">
+            <div class="cert-modal-content">
+                <span class="cert-close-btn" id="close-pdf-modal">&times;</span>
+                <div class="iframe-container">
+                    <iframe id="pdf-iframe" src="" frameborder="0"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- All Certificates Modal -->
+        <div id="all-certs-modal" class="cert-modal hidden">
+            <div class="cert-modal-content all-certs-content">
+                <span class="cert-close-btn" id="close-all-certs-modal">&times;</span>
+                <h2 class="section-title" style="margin-bottom: 2rem; margin-top: 1rem;">All <span class="highlight">Certificates</span></h2>
+                <div class="all-certs-grid" id="all-certs-grid">
+                    <!-- All certs rendered here by JS -->
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 Siti Asiah. All rights reserved.</p>
+        </footer>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
